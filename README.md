@@ -1,3 +1,25 @@
+## <img src="axiomata/mark.svg" width="26" alt="Thompson Axiomata logo"> Common Core Ontologies
+
+[Explore in WebVOWL](https://webvowl.thompsonaxiomata.com/#cco-official) · [Atlas record](https://thompsonaxiomata.com/atlas/record/cco/) · [Learn](https://learn.thompsonaxiomata.com/) · [Ontology services](https://thompsonaxiomata.com/services/ontology-development)
+
+<a href="axiomata/ontology-map.svg"><img src="axiomata/ontology-map.svg" alt="Common Core Ontologies architecture: top level, mid level: things, mid level: events and information, mid level: measures and relations"></a>
+
+**[Starter kit](axiomata/README.md)**: load it into Oxigraph and run sample queries.
+
+<p align="center"><a href="https://thompson-axiomata.github.io/CommonCoreOntologies/"><img src="https://raw.githubusercontent.com/thompson-axiomata/CommonCoreOntologies/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of Common Core Ontologies, 32 of its best-connected classes"></a></p>
+
+| | |
+|---|---|
+| **Documentation** | [Term reference with embedded WebVOWL](https://thompson-axiomata.github.io/CommonCoreOntologies/) · 1,400 classes, 165 properties |
+| **Persistent IRI** | <https://www.commoncoreontologies.org/CommonCoreOntologiesMerged> (publisher namespace) |
+| **Thompson Axiomata namespace** | <https://thompsonaxiomata.com/ns/cco> |
+| **Atlas record** | <https://thompsonaxiomata.com/atlas/record/cco/> |
+| **License** | [BSD-3-Clause (project repository)](https://raw.githubusercontent.com/CommonCoreOntology/CommonCoreOntologies/v2.2/LICENSE) |
+
+This fork is maintained by Brent Alexander Thompson, [Thompson Axiomata LLC](https://thompsonaxiomata.com/). The map and starter kit are independent additions. The ontology is the work of its original authors, whose README and license follow.
+
+---
+
 ## CCO 3.0 — Community Review of Proposed Revisions
 
 We are preparing for the December 31, 2026 release of the Common Core Ontologies (CCO) 3.0 and invite members of the ontology community to review the proposed revisions.
