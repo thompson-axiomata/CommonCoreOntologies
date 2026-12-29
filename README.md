@@ -1,3 +1,15 @@
+## <img src="axiomata/mark.svg" width="26" alt="Thompson Axiomata logo"> Common Core Ontologies
+
+[Explore in WebVOWL](https://webvowl.thompsonaxiomata.com/#cco-official) · [Atlas record](https://thompsonaxiomata.com/atlas/record/cco/) · [Learn](https://learn.thompsonaxiomata.com/) · [Ontology services](https://thompsonaxiomata.com/services/ontology-development)
+
+<a href="axiomata/ontology-map.svg"><img src="axiomata/ontology-map.svg" alt="Common Core Ontologies architecture: top level, mid level: things, mid level: events and information, mid level: measures and relations"></a>
+
+**[Starter kit](axiomata/README.md)**: load it into Oxigraph and run sample queries.
+
+This fork is maintained by Brent Alexander Thompson, [Thompson Axiomata LLC](https://thompsonaxiomata.com/). The map and starter kit are independent additions. The ontology is the work of its original authors, whose README and license follow.
+
+---
+
 ## CCO 3.0 — Community Review of Proposed Revisions
 
 We are preparing for the December 31, 2026 release of the Common Core Ontologies (CCO) 3.0 and invite members of the ontology community to review the proposed revisions.
