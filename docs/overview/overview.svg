@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1758 1191" role="img" aria-labelledby="t d" font-family="Roboto, Segoe UI, Helvetica, Arial, sans-serif">
+<title id="t">Common Core Ontologies architecture</title>
+<desc id="d">Top level: Continuants, Occurrents; Mid level: things: Agent, Artifact, Facility, Geospatial; Mid level: events and information: Event, Time, Information Entity, Quality; Mid level: measures and relations: Units of Measure, Currency Unit, Extended Relation</desc>
+<defs><marker id="s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#0c2946"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#b45f2a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="46" y="66" font-size="34" font-weight="700" fill="#0c2946">Common Core Ontologies</text>
+<text x="46" y="98" font-size="17" fill="#4c5d69">A mid-level suite of eleven modules that extends BFO</text>
+<text x="46" y="126" font-size="14" fill="#008881" font-weight="700">1,437 classes · 182 properties</text>
+<rect x="24" y="176.0" width="1710.0" height="152.0" rx="16" fill="#e8edf3"/><rect x="24" y="176.0" width="6" height="152.0" rx="3" fill="#0c2946"/>
+<text x="46.0" y="210.0" font-size="18" fill="#0c2946" font-weight="700">Top level</text>
+<text x="46.0" y="233.0" font-size="13" fill="#4c5d69" font-weight="400">Basic Formal Ontology,</text>
+<text x="46.0" y="251.0" font-size="13" fill="#4c5d69" font-weight="400">ISO/IEC 21838-2</text>
+<rect x="24" y="434.0" width="1710.0" height="152.0" rx="16" fill="#e6f0f4"/><rect x="24" y="434.0" width="6" height="152.0" rx="3" fill="#23617a"/>
+<text x="46.0" y="468.0" font-size="18" fill="#23617a" font-weight="700">Mid level: things</text>
+<text x="46.0" y="491.0" font-size="13" fill="#4c5d69" font-weight="400">What exists and where it is</text>
+<rect x="24" y="692.0" width="1710.0" height="152.0" rx="16" fill="#e2f3f1"/><rect x="24" y="692.0" width="6" height="152.0" rx="3" fill="#008881"/>
+<text x="46.0" y="726.0" font-size="18" fill="#008881" font-weight="700">Mid level: events</text>
+<text x="46.0" y="749.0" font-size="18" fill="#008881" font-weight="700">and information</text>
+<text x="46.0" y="772.0" font-size="13" fill="#4c5d69" font-weight="400">What happens, when, and</text>
+<text x="46.0" y="790.0" font-size="13" fill="#4c5d69" font-weight="400">what records it</text>
+<rect x="24" y="925.0" width="1710.0" height="152.0" rx="16" fill="#f8efe5"/><rect x="24" y="925.0" width="6" height="152.0" rx="3" fill="#9a5a1e"/>
+<text x="46.0" y="959.0" font-size="18" fill="#9a5a1e" font-weight="700">Mid level: measures</text>
+<text x="46.0" y="982.0" font-size="18" fill="#9a5a1e" font-weight="700">and relations</text>
+<text x="46.0" y="1005.0" font-size="13" fill="#4c5d69" font-weight="400">Units and extra relations</text>
+<path d="M835.0 454.0L835.0 433.8Q835.0 424.8 844.0 424.8L1220.0 424.8Q1229.0 424.8 1229.0 415.8L1229.0 308.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M1183.0 454.0L1183.0 433.8Q1183.0 424.8 1192.0 424.8L1220.0 424.8Q1229.0 424.8 1229.0 415.8L1229.0 308.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M443.0 566.0L443.0 673.8Q443.0 682.8 452.0 682.8L1130.0 682.8Q1139.0 682.8 1139.0 673.8L1139.0 566.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M1549.0 454.0L1549.0 433.8Q1549.0 424.8 1540.0 424.8L1238.0 424.8Q1229.0 424.8 1229.0 415.8L1229.0 308.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M781.0 712.0L781.0 633.4Q781.0 624.4 772.0 624.4L635.0 624.4Q626.0 624.4 626.0 615.4L626.0 375.4Q626.0 366.4 635.0 366.4L764.0 366.4Q773.0 366.4 773.0 357.4L773.0 308.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M451.0 712.0L451.0 633.4Q451.0 624.4 460.0 624.4L617.0 624.4Q626.0 624.4 626.0 615.4L626.0 375.4Q626.0 366.4 635.0 366.4L764.0 366.4Q773.0 366.4 773.0 357.4L773.0 308.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M1165.0 712.0L1165.0 662.6Q1165.0 653.6 1156.0 653.6L1001.0 653.6Q992.0 653.6 992.0 644.6L992.0 433.8Q992.0 424.8 1001.0 424.8L1220.0 424.8Q1229.0 424.8 1229.0 415.8L1229.0 308.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M1549.0 712.0L1549.0 662.6Q1549.0 653.6 1540.0 653.6L1001.0 653.6Q992.0 653.6 992.0 644.6L992.0 433.8Q992.0 424.8 1001.0 424.8L1220.0 424.8Q1229.0 424.8 1229.0 415.8L1229.0 308.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M1366.0 945.0L1366.0 893.5Q1366.0 884.5 1357.0 884.5L1220.0 884.5Q1211.0 884.5 1211.0 875.5L1211.0 824.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M1000.0 945.0L1000.0 893.5Q1000.0 884.5 1009.0 884.5L1202.0 884.5Q1211.0 884.5 1211.0 875.5L1211.0 824.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M634.0 945.0L634.0 858.2Q634.0 854.2 630.0 854.2L630.0 854.2Q626.0 854.2 626.0 850.2L626.0 600.7Q626.0 595.2 631.5 595.2L631.5 595.2Q637.0 595.2 637.0 589.7L637.0 404.6Q637.0 395.6 646.0 395.6L1112.0 395.6Q1121.0 395.6 1121.0 386.6L1121.0 308.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M634.0 945.0L634.0 858.2Q634.0 854.2 630.0 854.2L630.0 854.2Q626.0 854.2 626.0 850.2L626.0 600.7Q626.0 595.2 631.5 595.2L631.5 595.2Q637.0 595.2 637.0 589.7L637.0 404.6Q637.0 395.6 646.0 395.6L1112.0 395.6Q1121.0 395.6 1121.0 386.6L1121.0 308.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M845.0 308.0L845.0 357.4Q845.0 366.4 854.0 366.4L1148.0 366.4Q1157.0 366.4 1157.0 357.4L1157.0 308.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M845.0 308.0L845.0 357.4Q845.0 366.4 854.0 366.4L1148.0 366.4Q1157.0 366.4 1157.0 357.4L1157.0 308.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1175.0 566.0L1175.0 586.2Q1175.0 595.2 1184.0 595.2L1192.0 595.2Q1201.0 595.2 1201.0 604.2L1201.0 712.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1175.0 566.0L1175.0 586.2Q1175.0 595.2 1184.0 595.2L1192.0 595.2Q1201.0 595.2 1201.0 604.2L1201.0 712.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M799.0 454.0L799.0 342.2Q799.0 337.2 804.0 337.2L804.0 337.2Q809.0 337.2 809.0 332.2L809.0 308.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M799.0 454.0L799.0 342.2Q799.0 337.2 804.0 337.2L804.0 337.2Q809.0 337.2 809.0 332.2L809.0 308.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M853.0 712.0L853.0 633.4Q853.0 624.4 862.0 624.4L994.0 624.4Q1003.0 624.4 1003.0 615.4L1003.0 346.2Q1003.0 337.2 1012.0 337.2L1184.0 337.2Q1193.0 337.2 1193.0 328.2L1193.0 308.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M853.0 712.0L853.0 633.4Q853.0 624.4 862.0 624.4L994.0 624.4Q1003.0 624.4 1003.0 615.4L1003.0 346.2Q1003.0 337.2 1012.0 337.2L1184.0 337.2Q1193.0 337.2 1193.0 328.2L1193.0 308.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1139.0 824.0L1139.0 905.8Q1139.0 914.8 1130.0 914.8L452.0 914.8Q443.0 914.8 443.0 905.8L443.0 824.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1139.0 824.0L1139.0 905.8Q1139.0 914.8 1130.0 914.8L452.0 914.8Q443.0 914.8 443.0 905.8L443.0 824.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M809.0 824.0L809.0 845.2Q809.0 854.2 818.0 854.2L1166.0 854.2Q1175.0 854.2 1175.0 845.2L1175.0 824.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M809.0 824.0L809.0 845.2Q809.0 854.2 818.0 854.2L1166.0 854.2Q1175.0 854.2 1175.0 845.2L1175.0 824.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M817.0 566.0L817.0 586.2Q817.0 595.2 817.0 604.2L817.0 712.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M817.0 566.0L817.0 586.2Q817.0 595.2 817.0 604.2L817.0 712.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1211.0 566.0L1211.0 615.4Q1211.0 624.4 1220.0 624.4L1532.0 624.4Q1541.0 624.4 1541.0 615.4L1541.0 566.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1211.0 566.0L1211.0 615.4Q1211.0 624.4 1220.0 624.4L1532.0 624.4Q1541.0 624.4 1541.0 615.4L1541.0 566.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<rect x="840.0" y="384.6" width="78.1" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="879.0" y="400.1" font-size="13" fill="#8a4315" text-anchor="middle">describes</text>
+<rect x="962.0" y="355.4" width="78.1" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1001.0" y="370.9" font-size="13" fill="#8a4315" text-anchor="middle">occurs in</text>
+<rect x="1135.2" y="584.2" width="105.7" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1188.0" y="599.7" font-size="13" fill="#8a4315" text-anchor="middle">is carrier of</text>
+<rect x="771.9" y="326.2" width="64.3" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="804.0" y="341.7" font-size="13" fill="#8a4315" text-anchor="middle">permits</text>
+<rect x="1038.2" y="326.2" width="119.5" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1098.0" y="341.7" font-size="13" fill="#8a4315" text-anchor="middle">has participant</text>
+<rect x="748.5" y="903.8" width="85.0" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="791.0" y="919.2" font-size="13" fill="#8a4315" text-anchor="middle">designates</text>
+<rect x="932.2" y="843.2" width="119.5" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="992.0" y="858.8" font-size="13" fill="#8a4315" text-anchor="middle">has participant</text>
+<rect x="791.8" y="584.2" width="50.5" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="817.0" y="599.7" font-size="13" fill="#8a4315" text-anchor="middle">sends</text>
+<rect x="1333.5" y="613.4" width="85.0" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1376.0" y="628.9" font-size="13" fill="#8a4315" text-anchor="middle">located in</text>
+<rect x="1057.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M1057.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="1069.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Continuants</text>
+<text x="1281.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">25</text>
+<text x="1069.0" y="250.0" font-size="13.5" fill="#19242d" >independent continuant</text>
+<text x="1069.0" y="271.0" font-size="13.5" fill="#19242d" >specifically dependent continuant</text>
+<text x="1069.0" y="292.0" font-size="13.5" fill="#19242d" >generically dependent continuant</text>
+<rect x="691.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M691.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="703.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Occurrents</text>
+<text x="915.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">11</text>
+<text x="703.0" y="250.0" font-size="13.5" fill="#19242d" >process</text>
+<text x="703.0" y="271.0" font-size="13.5" fill="#19242d" >process boundary</text>
+<text x="703.0" y="292.0" font-size="13.5" fill="#19242d" >temporal region</text>
+<rect x="691.0" y="454.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M691.0 464.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="703.0" y="477.0" font-size="15" fill="#fff" font-weight="700">Agent</text>
+<text x="915.0" y="477.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">139</text>
+<text x="703.0" y="508.0" font-size="13.5" fill="#19242d" >Group of Agents</text>
+<text x="703.0" y="529.0" font-size="13.5" fill="#19242d" >Delimiting Domain</text>
+<text x="703.0" y="550.0" font-size="13.5" fill="#19242d" >Process Regulation</text>
+<rect x="1057.0" y="454.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M1057.0 464.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="1069.0" y="477.0" font-size="15" fill="#fff" font-weight="700">Artifact</text>
+<text x="1281.0" y="477.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">547</text>
+<text x="1069.0" y="508.0" font-size="13.5" fill="#19242d" >Material Artifact</text>
+<text x="1069.0" y="529.0" font-size="13.5" fill="#19242d" >Artifact Function</text>
+<text x="1069.0" y="550.0" font-size="13.5" fill="#19242d" >Sensor</text>
+<rect x="325.0" y="454.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M325.0 464.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="337.0" y="477.0" font-size="15" fill="#fff" font-weight="700">Facility</text>
+<text x="549.0" y="477.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">91</text>
+<text x="337.0" y="508.0" font-size="13.5" fill="#19242d" >Storage Facility</text>
+<text x="337.0" y="529.0" font-size="13.5" fill="#19242d" >Factory</text>
+<text x="337.0" y="550.0" font-size="13.5" fill="#19242d" >Military Facility</text>
+<rect x="1423.0" y="454.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M1423.0 464.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="1435.0" y="477.0" font-size="15" fill="#fff" font-weight="700">Geospatial</text>
+<text x="1647.0" y="477.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">66</text>
+<text x="1435.0" y="508.0" font-size="13.5" fill="#19242d" >Environmental Feature</text>
+<text x="1435.0" y="529.0" font-size="13.5" fill="#19242d" >Object Track</text>
+<text x="1435.0" y="550.0" font-size="13.5" fill="#19242d" >Object Track Point</text>
+<rect x="691.0" y="712.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M691.0 722.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="703.0" y="735.0" font-size="15" fill="#fff" font-weight="700">Event</text>
+<text x="915.0" y="735.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">327</text>
+<text x="703.0" y="766.0" font-size="13.5" fill="#19242d" >Act</text>
+<text x="703.0" y="787.0" font-size="13.5" fill="#19242d" >Frequency</text>
+<text x="703.0" y="808.0" font-size="13.5" fill="#19242d" >Change</text>
+<rect x="325.0" y="712.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M325.0 722.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="337.0" y="735.0" font-size="15" fill="#fff" font-weight="700">Time</text>
+<text x="549.0" y="735.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">55</text>
+<text x="337.0" y="766.0" font-size="13.5" fill="#19242d" >Day</text>
+<text x="337.0" y="787.0" font-size="13.5" fill="#19242d" >Year</text>
+<text x="337.0" y="808.0" font-size="13.5" fill="#19242d" >Week</text>
+<rect x="1057.0" y="712.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M1057.0 722.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="1069.0" y="735.0" font-size="15" fill="#fff" font-weight="700">Information Entity</text>
+<text x="1281.0" y="735.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">227</text>
+<text x="1069.0" y="766.0" font-size="13.5" fill="#19242d" >Information Content Entity</text>
+<text x="1069.0" y="787.0" font-size="13.5" fill="#19242d" >Information Bearing Entity</text>
+<text x="1069.0" y="808.0" font-size="13.5" fill="#19242d" >Information Quality Entity</text>
+<rect x="1423.0" y="712.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M1423.0 722.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="1435.0" y="735.0" font-size="15" fill="#fff" font-weight="700">Quality</text>
+<text x="1647.0" y="735.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">110</text>
+<text x="1435.0" y="766.0" font-size="13.5" fill="#19242d" >Disposition to Interact with Ele…</text>
+<text x="1435.0" y="787.0" font-size="13.5" fill="#19242d" >Shape Quality</text>
+<text x="1435.0" y="808.0" font-size="13.5" fill="#19242d" >Size Quality</text>
+<rect x="1240.0" y="945.0" width="236" height="112" rx="10" fill="#fff" stroke="#9a5a1e" stroke-width="1.4"/><path d="M1240.0 955.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#9a5a1e"/>
+<text x="1252.0" y="968.0" font-size="15" fill="#fff" font-weight="700">Units of Measure</text>
+<text x="1464.0" y="968.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">168</text>
+<text x="1252.0" y="999.0" font-size="13.5" fill="#19242d" >Measurement Unit of Flow</text>
+<text x="1252.0" y="1020.0" font-size="13.5" fill="#19242d" >Measurement Unit of Mass</text>
+<text x="1252.0" y="1041.0" font-size="13.5" fill="#19242d" >Measurement Unit of Area</text>
+<rect x="874.0" y="945.0" width="236" height="112" rx="10" fill="#fff" stroke="#9a5a1e" stroke-width="1.4"/><path d="M874.0 955.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#9a5a1e"/>
+<text x="886.0" y="968.0" font-size="15" fill="#fff" font-weight="700">Currency Unit</text>
+<text x="1098.0" y="968.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">129</text>
+<text x="886.0" y="999.0" font-size="13.5" fill="#19242d" >Measurement Unit of Currency</text>
+<text x="886.0" y="1020.0" font-size="13.5" fill="#19242d" >Afghanistan Afghani</text>
+<text x="886.0" y="1041.0" font-size="13.5" fill="#19242d" >Albania Lek</text>
+<rect x="508.0" y="945.0" width="236" height="112" rx="10" fill="#fff" stroke="#9a5a1e" stroke-width="1.4"/><path d="M508.0 955.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#9a5a1e"/>
+<text x="520.0" y="968.0" font-size="15" fill="#fff" font-weight="700">Extended Relation</text>
+<text x="732.0" y="968.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">33</text>
+<text x="520.0" y="999.0" font-size="13.5" fill="#19242d" >has process part</text>
+<text x="520.0" y="1020.0" font-size="13.5" fill="#19242d" >caused by</text>
+<text x="520.0" y="1041.0" font-size="13.5" fill="#19242d" >is cause of</text>
+<text x="46.0" y="1115.0" font-size="13" fill="#19242d" font-weight="700">How to read it</text>
+<path d="M156 1111.0h44" stroke="#0c2946" stroke-width="2" marker-end="url(#s)"/>
+<text x="210.0" y="1115.0" font-size="13" fill="#4c5d69" >specializes</text>
+<path d="M298 1111.0h44" stroke="#b45f2a" stroke-dasharray="7 4" stroke-width="2" marker-end="url(#r)"/>
+<text x="352.0" y="1115.0" font-size="13" fill="#4c5d69" >strongest relations between modules</text>
+<text x="588.0" y="1115.0" font-size="13" fill="#4c5d69" >Numbers count terms: classes, relations and individuals.</text>
+<path d="M24 1135.0h1710.0" stroke="#dce3eb"/>
+<text x="46.0" y="1163.0" font-size="13" fill="#4c5d69" >Source: Common Core Ontologies, develop branch</text>
+</svg>

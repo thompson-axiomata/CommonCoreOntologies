@@ -2,6 +2,8 @@
 
 We are preparing for the December 31, 2026 release of the Common Core Ontologies (CCO) 3.0 and invite members of the ontology community to review the proposed revisions.
 
+New here? The [overview](docs/overview/README.md) has a map of the main parts, a sample query and a graph you can browse.
+
 ### [Participate in the CCO 3.0 Community Review](https://github.com/CommonCoreOntology/CommonCoreOntologies/discussions/966)
 
 The discussion linked above will serve as the central location for tracking proposed revisions, associated pull requests, relevant historical discussions, supporting documentation, and review outcomes.
