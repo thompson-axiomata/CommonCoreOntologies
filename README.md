@@ -1,6 +1,6 @@
 ## <img src="axiomata/mark.svg" width="26" alt="Thompson Axiomata logo"> Common Core Ontologies
 
-[Explore in WebVOWL](https://webvowl.thompsonaxiomata.com/#cco-official) · [Atlas record](https://thompsonaxiomata.com/atlas/record/cco/) · [Learn](https://learn.thompsonaxiomata.com/) · [Ontology services](https://thompsonaxiomata.com/services/ontology-development)
+[Explore in WebVOWL](https://webvowl.thompsonaxiomata.com/#cco-official) · [Atlas record](https://thompsonaxiomata.com/atlas/record/cco/) · [Learn](https://learn.thompsonaxiomata.com/) · [Ontology services](https://thompsonaxiomata.com/services/ontology-development) · [Official documentation](https://commoncoreontology.github.io/cco-webpage/)
 
 <a href="axiomata/ontology-map.svg"><img src="axiomata/ontology-map.svg" alt="Common Core Ontologies architecture: top level, mid level: things, mid level: events and information, mid level: measures and relations"></a>
 
